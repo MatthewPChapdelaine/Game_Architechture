@@ -6,6 +6,9 @@ Use simple box colliders for walls, floors, pillars, and other regular kit
 pieces. A mesh collider is an exception, not the default: record why primitive
 colliders cannot represent the required shape and test its runtime cost and
 player behavior.
+Unity notes that mesh colliders can match complex geometry, while primitives
+can be more efficient and stable for moving or dynamic objects; see the
+[Unity collider reference](../05-references/bibliography.md#unity-manual-mesh-collider).
 
 For door and window modules, use a small set of boxes around the opening rather
 than a single collider that fills the opening. Collider geometry must match the

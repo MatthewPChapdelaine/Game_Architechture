@@ -13,11 +13,14 @@ Mark objects static only when their behavior and intended lighting workflow
 justify it. GPU instancing requires compatible meshes, materials, shaders, and
 render settings. Static batching and instancing have different constraints and
 may not benefit the same objects. Choose deliberately and profile rather than
-enabling flags indiscriminately.
+enabling flags indiscriminately. See Unity's references on
+[static batching](../05-references/bibliography.md#unity-manual-static-batching)
+and [GPU instancing](../05-references/bibliography.md#unity-manual-gpu-instancing).
 
 ## Lighting and materials
 
-Use shared materials where they preserve quality and compatibility. Document
+Use shared materials where they preserve quality and compatibility; do not
+assume material reuse guarantees a specific draw-call reduction. Document
 baked-lighting assumptions, lightmap UV requirements, probe strategy, and
 dynamic-light exceptions. Check seams, lightmap artifacts, exposure, and
 readability at player height.

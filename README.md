@@ -18,6 +18,9 @@ into standards, production workflows, quality gates, and reusable templates.
    [Review Checklists](docs/03-quality/review-checklists.md) before release.
 5. Copy the relevant files from [Templates](docs/04-templates/) for each world,
    asset, decision, review, and release.
+6. Consult the [Documentation QA Report](docs/03-quality/documentation-qa.md)
+   and [Linked Bibliography](docs/05-references/bibliography.md) for evidence
+   coverage and known validation limits.
 
 ## Library map
 
@@ -28,6 +31,7 @@ into standards, production workflows, quality gates, and reusable templates.
 | [02 — Workflows](docs/02-workflows/) | Repeatable modeling, assembly, layout, comfort, and release procedures |
 | [03 — Quality](docs/03-quality/) | Verification matrix, reviews, budgets, and playtest scenarios |
 | [04 — Templates](docs/04-templates/) | Copy-ready records and project starter documents |
+| [05 — References](docs/05-references/bibliography.md) | Linked sources and claim-to-evidence map |
 
 ## System boundary
 

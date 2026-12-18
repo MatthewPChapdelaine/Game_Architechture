@@ -2,7 +2,9 @@
 
 ## Units and axes
 
-- Model and measure in meters. One Unity unit represents one meter.
+- Model and measure in meters. For this system, configure the project so one
+  Unity unit is treated as one meter; confirm import scale in each target
+  project. See the [Blender units reference](../05-references/bibliography.md#blender-manual-units).
 - Use `X` for width, `Y` for vertical, and `Z` for depth.
 - A standard bay is `4 m × 4 m`; the standard floor-to-floor envelope is `4 m`.
 - Snap primary structure at `1 m`, secondary detail at `0.25 m`.
@@ -19,7 +21,11 @@ specification and asset register.
 Faces that connect to neighboring modules MUST land on the declared grid.
 Origins and bounds must be checked in both the DCC scene and the Unity prefab.
 
-## Human-scale starting dimensions
+## Project baseline dimensions
+
+These are kit conventions, not building-code requirements, accessibility
+criteria, or dimensions validated for all avatars. See the
+[QA report](../03-quality/documentation-qa.md) for validation limits.
 
 | Feature | Standard | Notes |
 | --- | ---: | --- |

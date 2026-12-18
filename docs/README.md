@@ -29,3 +29,4 @@ budget, or the asset register and needs an owner and verification method.
 | `02-workflows` | Ordered procedures and hand-offs |
 | `03-quality` | Acceptance evidence and release gates |
 | `04-templates` | Copy-ready project records |
+| `05-references` | Linked bibliography and claim coverage |

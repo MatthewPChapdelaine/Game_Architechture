@@ -9,7 +9,8 @@
 
 ## Model
 
-1. Set scene units to metric and confirm the project unit scale.
+1. Set scene units to metric and confirm the project unit scale. See the
+   [Blender units reference](../05-references/bibliography.md#blender-manual-units).
 2. Model the nominal envelope against a dimensioned reference or grid.
 3. Keep the module origin and connection planes exact.
 4. Apply transforms before export where the pipeline requires it; verify scale
@@ -31,6 +32,8 @@
 
 Export only approved objects and required data. Use the format and options named
 by the project; do not assume one FBX preset is correct for every pipeline.
+See the [Blender FBX reference](../05-references/bibliography.md#blender-manual-fbx)
+and verify the selected exporter options in the target application.
 Export a test copy, import it into the target Unity version, and verify
 orientation, scale, normals, materials, naming, and pivot before publishing.
 

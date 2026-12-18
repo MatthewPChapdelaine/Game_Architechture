@@ -2,6 +2,9 @@
 
 This workflow is a design review aid, not a claim of accessibility compliance.
 Test with the intended audience and target hardware.
+For broader XR accessibility needs, consult the
+[W3C XR Accessibility User Requirements](../05-references/bibliography.md#w3c-xr-accessibility-user-requirements);
+it is informative guidance, not a conformance standard.
 
 ## Spatial comfort
 
