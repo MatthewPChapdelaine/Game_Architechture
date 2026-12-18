@@ -65,8 +65,15 @@ Approximately 90% of a complete world—hallways, multi-story rooms, plazas, and
 
 Standardization only delivers frame-rate gains when materials, colliders, and lighting flags follow the same discipline:
 
-- **One Material (Trim Sheet):** Map all eight meshes to a single 2K or 4K trim sheet texture (horizontal strips for wall paneling, floor tiles, metal trim, and emissive accents). Sharing one material allows Unity to batch the entire level into minimal draw calls.
+- **Shared Materials (Trim Sheet):** Map compatible meshes to a shared trim sheet texture (horizontal strips for wall paneling, floor tiles, metal trim, and emissive accents). A shared material can reduce material variety and create batching opportunities, but does not guarantee minimal draw calls; profile the assembled world on its target platform.
 - **Primitive Colliders Only:** Never use Mesh Colliders on modular architecture. Attach a single Unity `BoxCollider` to each prefab (or a few simple boxes framing a doorway).
-- **Static & Instanced:** Mark all placed kit pieces as `Static` for baked lighting and static batching, and enable `Enable GPU Instancing` on the master material.
+- **Static or Instanced:** Mark objects static only when their lighting and behavior require it. Enable GPU instancing only for compatible meshes, shaders, and materials. These techniques have different constraints; choose deliberately and verify gains in the target project.
 
 > **Operating Maxim:** One is many. Build the kit once, lock it to the grid, and snap it together anywhere.
+
+## 4. Production Library
+
+The companion [Modular World-Building Library](README.md) expands this SOP into
+governance, grid and kit standards, Blender and Unity workflows, quality gates,
+and reusable project templates. Its Markdown files are the maintained source of
+truth for the production system.
